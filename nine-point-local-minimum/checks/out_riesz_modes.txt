@@ -1,0 +1,32 @@
+   s    predicted soft eigenvalue   nearest Hessian eigenvalue   #neg  #zero   smallest other
+-1.50     -0.024474789333           -0.024474789333         4      6        0.168490
+-1.00     -0.027486296746           -0.027486296746         4      6        0.396470
+-0.50     -0.016906748584           -0.016906748584         4      6        0.675926
+ 0.00      0.000000000000            0.000000000000         0     10        1.000000
+ 0.25      0.008690224531            0.008690224531         0      6        1.176893
+ 0.50      0.016448592221            0.016448592221         0      6        1.362797
+ 1.00      0.026015724319            0.026015724319         0      6        1.759222
+ 1.50      0.022534846321            0.022534846321         0      6        2.184847
+ 1.75      0.014020739789            0.014020739789         0      6        2.407378
+ 2.00      0.000000000000            0.000000000000         0     10        2.635792
+ 2.50     -0.047522984091           -0.047522984091         4      6        3.108629
+ 3.00     -0.125979513966           -0.125979513966         4      6        3.600302
+ 4.00     -0.400000000000           -0.400000000000         4      6        4.629410
+logarithmic Hessian against the 27 eigenvalues in the reconciliation note: largest difference 1.8e-15
+harmonic Hessian against the 27 published eigenvalues: largest difference 5.3e-15
+
+logarithmic, -sum log|x-y|
+  relaxed quartic = 5/8*(A^2+B^2) + (-5/24)*A*B + 125/48*(ad-bc)^2
+  numerically 0.6250000000, -0.2083333333, 2.6041666667;  form exact: True, hard block positive definite: True, quartic positive definite: True
+  direct energy / rho^4 -> 3.0151666666671   exact quartic 3.0151666666667
+  direct energy / rho^4 -> 0.042770833333335   exact quartic 0.042770833333333
+  direct energy / rho^4 -> 3.0910312500007   exact quartic 3.09103125
+
+harmonic, sum |x-y|^-2
+  relaxed quartic = 12/7*(A^2+B^2) + (4/7)*A*B + 321/56*(ad-bc)^2
+  numerically 1.7142857143, 0.5714285714, 5.7321428571;  form exact: True, hard block positive definite: True, quartic positive definite: True
+  direct energy / rho^4 -> 8.0830000000014   exact quartic 8.083
+  direct energy / rho^4 -> 0.11791428571429   exact quartic 0.11791428571429
+  direct energy / rho^4 -> 8.4821160714308   exact quartic 8.4821160714286
+
+ALL CHECKS PASSED
