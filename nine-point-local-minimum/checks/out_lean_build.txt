@@ -1,0 +1,19 @@
+$ make -j4        (clean unzip, empty build directory, 4 cores: exit 0 in 238 s)
+lean -o build/NinePoint/Pairs.olean NinePoint/Pairs.lean
+lean -o build/NinePoint/Defs.olean NinePoint/Defs.lean
+lean -o build/NinePoint/Gauge.olean NinePoint/Gauge.lean
+lean -o build/NinePoint/Orders123.olean NinePoint/Orders123.lean
+lean -o build/NinePoint/Order4.olean NinePoint/Order4.lean
+lean -o build/NinePoint/Lower.olean NinePoint/Lower.lean
+lean -o build/NinePoint/Coord.olean NinePoint/Coord.lean
+lean -o build/NinePoint/Scale.olean NinePoint/Scale.lean
+lean -o build/NinePoint/Local.olean NinePoint/Local.lean
+lean -o build/NinePoint/Energy.olean NinePoint/Energy.lean
+lean -o build/NinePoint/LocalMain.olean NinePoint/LocalMain.lean
+lean -o build/NinePoint/Main.olean NinePoint/Main.lean
+lean -o build/NinePoint/Statement.olean NinePoint/Statement.lean
+'nine_point_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.nine_point_strict_local_min_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.W_eq_quartic_add_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.quartic_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -o build/NinePoint.olean NinePoint.lean

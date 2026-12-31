@@ -1,0 +1,27 @@
+$ leanchecker NinePoint.<module>        (run on the modules compiled from the clean unzip; no output means accepted)
+NinePoint.Coord  exit 0
+NinePoint.Defs  exit 0
+NinePoint.Energy  exit 0
+NinePoint.Gauge  exit 0
+NinePoint.Local  exit 0
+NinePoint.LocalMain  exit 0
+NinePoint.Lower  exit 0
+NinePoint.Main  exit 0
+NinePoint.Order4  exit 0
+NinePoint.Orders123  exit 0
+NinePoint.Pairs  exit 0
+NinePoint.Scale  exit 0
+NinePoint.Statement  exit 0
+
+$ lean -o kernel_control.olean kernel_control.lean        (contains a false theorem on purpose; plain lean accepts it)
+'contradiction_from_bogus' does not depend on any axioms
+exit 0
+
+$ leanchecker kernel_control        (must be rejected)
+leanchecker found a problem in kernel_control
+uncaught exception: while replaying declaration 'Nine.bogus':
+(kernel) declaration type mismatch, 'Nine.bogus' has type
+  True
+but it is expected to have type
+  False
+exit 1
